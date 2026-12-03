@@ -12,53 +12,33 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Nisra =====
-[1]Nisra       |18:52:50 | 02-12-2026| login OK @nisrayurima | score=3890 rank=1693
-[1]Nisra       |18:52:50 | 02-12-2026| serverTime=2026-12-02T18:52:50.000Z local=2026-12-02T18:52:50.237Z
+[1]Nisra       |01:45:05 | 03-12-2026| login OK @nisrayurima | score=4000 rank=1512
+[1]Nisra       |01:45:05 | 03-12-2026| serverTime=2026-12-03T01:45:05.000Z local=2026-12-03T01:45:05.824Z
 --> [1]Nisra menjalankan: Claim Daily
-[1]Nisra       |18:52:51 | 02-12-2026| daily: OK +10 poin score=3900
---> [1]Nisra menjalankan: Auto All Tasks (10 pending)
-[1]Nisra       |18:52:53 | 02-12-2026| [1/10] 4826a2ce (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/nisrayurima/status/2128200460855706483
-[1]Nisra       |18:52:53 | 02-12-2026| delay 10s...
-[1]Nisra       |18:53:04 | 02-12-2026| [2/10] 19e0cd6e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/nisrayurima/status/2128200169170487589
-[1]Nisra       |18:53:04 | 02-12-2026| delay 10s...
-[1]Nisra       |18:53:16 | 02-12-2026| [3/10] d0bee7be (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/nisrayurima/status/2128200292670324015
-[1]Nisra       |18:53:16 | 02-12-2026| delay 10s...
-[1]Nisra       |18:53:28 | 02-12-2026| [4/10] 4dbb399e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/nisrayurima/status/2128200492350791380
-[1]Nisra       |18:53:28 | 02-12-2026| delay 10s...
-[1]Nisra       |18:53:39 | 02-12-2026| [5/10] 29889954 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/nisrayurima/status/2128200395419311346
-[1]Nisra       |18:53:39 | 02-12-2026| delay 10s...
-[1]Nisra       |18:53:51 | 02-12-2026| [6/10] ff371c30 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/nisrayurima/status/2128200602591545875
-[1]Nisra       |18:53:51 | 02-12-2026| delay 10s...
-[1]Nisra       |18:54:02 | 02-12-2026| [7/10] a885951c (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/nisrayurima/status/2128200705978767975
-[1]Nisra       |18:54:02 | 02-12-2026| delay 10s...
-[1]Nisra       |18:54:14 | 02-12-2026| [8/10] 00f2659d (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/nisrayurima/status/2128200456502082929
-[1]Nisra       |18:54:14 | 02-12-2026| delay 10s...
-[1]Nisra       |18:54:25 | 02-12-2026| [9/10] dffe85e8 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/nisrayurima/status/2128200542734172215
-[1]Nisra       |18:54:25 | 02-12-2026| delay 10s...
-[1]Nisra       |18:54:37 | 02-12-2026| [10/10] 38886cc5 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/nisrayurima/status/2128200762455920170
-[1]Nisra       |18:54:37 | 02-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Nisra       |18:54:39 | 02-12-2026| [1/1] 4826a2ce (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2128198907155145 | proof=https://x.com/nisrayurima/status/2128200571544025124
+[1]Nisra       |01:45:08 | 03-12-2026| daily: sudah klaim (already=true) score=4000
+--> [1]Nisra menjalankan: Auto All Tasks (0 pending)
+[1]Nisra       |01:45:08 | 03-12-2026| mode auto: verify 0 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
 --> [1]Nisra menjalankan: Watch Anime
-[1]Nisra       |18:54:40 | 02-12-2026| watch: semua video sudah completed
+[1]Nisra       |01:45:08 | 03-12-2026| watch: semua video sudah completed
 --> [1]Nisra menjalankan: Read Article
-[1]Nisra       |18:54:40 | 02-12-2026| news: 35/35 artikel selesai dibaca
-[1]Nisra       |18:54:41 | 02-12-2026| mint eligibility: {"userId":"1917970230825111553","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@nisrayurima","status":"submitted","revision":"b1058d39-f937-478f-b967-920ee8d3ff
-[1]Nisra       |18:54:41 | 02-12-2026| news: semua artikel sudah dibaca
+[1]Nisra       |01:45:09 | 03-12-2026| news: 35/35 artikel selesai dibaca
+[1]Nisra       |01:45:10 | 03-12-2026| mint eligibility: {"userId":"1917970230825111553","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@nisrayurima","status":"submitted","revision":"b1058d39-f937-478f-b967-920ee8d3ff
+[1]Nisra       |01:45:10 | 03-12-2026| news: semua artikel sudah dibaca
 --> [1]Nisra menjalankan: Quiz Anime
 --> [1]Nisra menjalankan: Music Missions (realtime, bisa lama!)
-[1]Nisra       |18:54:42 | 02-12-2026| music: kedua misi sudah tercapai, stop
-[1]Nisra       |18:54:42 | 02-12-2026| mission music-listens-10: sudah diklaim
-[1]Nisra       |18:54:42 | 02-12-2026| mission music-minutes-30: sudah diklaim
-[1]Nisra       |18:54:42 | 02-12-2026| mission anime-completed-3: sudah diklaim
+[1]Nisra       |01:45:11 | 03-12-2026| music: kedua misi sudah tercapai, stop
+[1]Nisra       |01:45:11 | 03-12-2026| mission music-listens-10: sudah diklaim
+[1]Nisra       |01:45:11 | 03-12-2026| mission music-minutes-30: sudah diklaim
+[1]Nisra       |01:45:11 | 03-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Nisra menjalankan: Claim Missions
-[1]Nisra       |18:54:43 | 02-12-2026| mission music-listens-10: sudah diklaim
-[1]Nisra       |18:54:43 | 02-12-2026| mission music-minutes-30: sudah diklaim
-[1]Nisra       |18:54:43 | 02-12-2026| mission anime-completed-3: sudah diklaim
+[1]Nisra       |01:45:11 | 03-12-2026| mission music-listens-10: sudah diklaim
+[1]Nisra       |01:45:11 | 03-12-2026| mission music-minutes-30: sudah diklaim
+[1]Nisra       |01:45:11 | 03-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Nisra menjalankan: Check Eligibility
 
 --- eligibility [1]Nisra ---
-  @nisrayurima | score=3890 rank=1693
-  tasks    [##########----------] 11/21
+  @nisrayurima | score=4000 rank=1512
+  tasks    [####################] 21/21
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -69,17 +49,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Nisra menjalankan: Read Manga
-[1]Nisra       |18:54:45 | 02-12-2026| manga: 0/13 chapter belum completed
+[1]Nisra       |01:45:12 | 03-12-2026| manga: 0/13 chapter belum completed
 --> [1]Nisra menjalankan: Get Gift
-[1]Nisra       |18:54:47 | 02-12-2026| gift: 3/12 belum diterima
-[1]Nisra       |18:54:47 | 02-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Nisra       |18:54:50 | 02-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Nisra       |18:54:52 | 02-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Nisra       |01:45:16 | 03-12-2026| gift: 3/12 belum diterima
+[1]Nisra       |01:45:17 | 03-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Nisra       |01:45:20 | 03-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Nisra       |01:45:22 | 03-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Nisra menjalankan: Setup Profile
-[1]Nisra       |18:54:55 | 02-12-2026| profile: bio="https://x.com/nisrayurima" fav=mony rewardAt=1791688837
-[1]Nisra       |18:54:55 | 02-12-2026| profile: bonus sudah diklaim, skip
+[1]Nisra       |01:45:25 | 03-12-2026| profile: bio="https://x.com/nisrayurima" fav=mony rewardAt=1791688837
+[1]Nisra       |01:45:25 | 03-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Nisra menjalankan: Bind Wallet
-[1]Nisra       |18:54:56 | 02-12-2026| wallet: sudah terikat 4LQUJ2MfZz... (solana)
+[1]Nisra       |01:45:28 | 03-12-2026| wallet ERROR: member-settings http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
 
 == RINGKASAN ==
-- Nisra: daily=claimed | tasks OK 11/11 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Nisra: daily=already | tasks OK 0/0 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet - | mint req=false open=false
